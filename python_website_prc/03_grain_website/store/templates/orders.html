@@ -1,0 +1,11 @@
+<h1>My Orders</h1>
+
+{% for order in orders %}
+
+<h3>Total : ₹ {{ order.total }}</h3>
+
+<p>{{ order.address }}</p>
+
+<p>{{ order.phone }}</p>
+
+{% endfor %}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+
+    <style>
+
+        body{
+            background:#222;
+            font-family:Arial;
+        }
+
+        .box{
+            width:350px;
+            background:white;
+            padding:30px;
+            margin:auto;
+            margin-top:100px;
+            border-radius:10px;
+        }
+
+        input{
+            width:100%;
+            padding:10px;
+            margin-top:10px;
+        }
+
+        button{
+            width:100%;
+            padding:10px;
+            background:black;
+            color:white;
+            border:none;
+            margin-top:15px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+<div class="box">
+
+    <h2>Register</h2>
+
+    <form method="POST">
+
+        {% csrf_token %}
+
+        <input type="text" name="username" placeholder="Enter Username">
+
+        <input type="email" name="email" placeholder="Enter Email">
+
+        <input type="password" name="password" placeholder="Enter Password">
+
+        <button type="submit">Register</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
